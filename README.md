@@ -1,15 +1,17 @@
 # HadiPC
 
-Interaktiver PC-Konfigurator zur Planung individueller Computer. Entwickelt mit Next.js und TypeScript.
+Interaktiver PC-Konfigurator zur Planung individueller Computer. **Portfolio-Demo** mit einem erweiterten Beispielkatalog – kein Preisvergleich in Echtzeit.
 
 **Live-Demo:** https://pc.hadihajali.de
 
 ## Funktionen
 
-- Komponenten aus acht Kategorien auswählen
-- Beispielkonfigurationen für Office, Gaming und Performance
-- Geschätzte Gesamtkosten und Leistungsaufnahme anzeigen
-- Basisprüfungen für CPU-Sockel, RAM, Gehäuse, Grafikkarte und Netzteil
+- 190 Beispieloptionen in 8 Kategorien (CPU, Mainboard, RAM, GPU, SSD/HDD, Netzteil, Gehäuse und Kühlung)
+- Suche, Preissortierung und Filter für passende Komponenten
+- Office-, Gaming- und Performance-Beispielkonfigurationen
+- Geschätzte Kosten, frei wählbares Budget und geschätzte Leistungsaufnahme
+- Zehn Basisprüfungen: CPU-Sockel, RAM-Generation, Mainboard-Formfaktor, GPU-Länge, Kühler-Sockel und -Abmessungen, Speicheranschluss, Netzteil-Formfaktor, Grafikausgabe und Netzteilreserve
+- Zwei Komponenten einer Kategorie vergleichen
 - Konfigurationen im Browser speichern, laden und als CSV exportieren
 - Deutsch, Englisch und Arabisch, Dark Mode und responsives Layout
 
@@ -32,6 +34,6 @@ Dann http://localhost:3000 öffnen.
 
 ## Demo-Hinweis
 
-Preise und Leistungswerte sind Beispielschätzungen, keine Live-Angebote. Die Kompatibilitätsprüfung ersetzt nicht die Prüfung der genauen Herstellerangaben, BIOS-Unterstützung, Anschlüsse und Abmessungen vor dem Kauf.
+Der Katalog enthält reale CPU/GPU-Modellfamilien sowie generische Beispielkonfigurationen für weitere Komponenten. Preise, Leistungswerte und Abmessungen sind illustrative Schätzungen, keine Live-Angebote oder verbindlichen Herstellerdaten. Die Basisprüfung ersetzt nicht die Prüfung konkreter Produktnummern, BIOS-Unterstützung, Stromanschlüsse, mechanischer Abstände und weiterer Herstellervorgaben.
 
 **Portfolio:** https://hadihajali.de
