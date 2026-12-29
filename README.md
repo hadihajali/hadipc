@@ -2,7 +2,7 @@
 
 Interaktiver PC-Konfigurator zur Planung individueller Computer. Entwickelt mit Next.js und TypeScript.
 
-**Live-Demo:** https://hadipc.vercel.app
+**Live-Demo:** https://pc.hadihajali.de
 
 ## Funktionen
 
